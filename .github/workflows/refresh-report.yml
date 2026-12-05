@@ -165,7 +165,7 @@ jobs:
         run: python -m evals.gate_report
       - name: Upload run telemetry + privacy audit
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: run-telemetry-${{ github.run_id }}
           path: runs/
