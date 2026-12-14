@@ -1,6 +1,5 @@
 {
-  "state": "published",
-  "finished_at": "2026-12-07T18:53:08+00:00",
-  "execution": "adoption-agent-refresh-9zjf9",
+  "state": "queued",
+  "requested_at": "2026-12-14T23:58:53+00:00",
   "issues": []
 }
