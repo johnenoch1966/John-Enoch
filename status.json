@@ -1,6 +1,6 @@
 {
-  "state": "running",
-  "started_at": "2026-12-15T00:01:40+00:00",
+  "state": "published",
+  "finished_at": "2026-12-15T01:17:42+00:00",
   "execution": "adoption-agent-refresh-rcw7f",
   "issues": []
 }
