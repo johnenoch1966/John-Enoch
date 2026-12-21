@@ -1,6 +1,6 @@
 {
-  "state": "running",
-  "started_at": "2026-12-21T14:01:57+00:00",
+  "state": "published",
+  "finished_at": "2026-12-21T15:33:01+00:00",
   "execution": "adoption-agent-refresh-xp7xp",
   "issues": []
 }
